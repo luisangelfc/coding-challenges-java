@@ -14,11 +14,11 @@ public class Coche {
         this.plazas = plazas;
     }
 
-    //declaración de método get que devuelve el color del coche
+    //declaración de metodo get que devuelve el color del coche
     public String getColor(){
         return color;
     }
-    //declaración de método set que modifica el color del coche
+    //declaración de metodo set que modifica el color del coche
     public void setColor (String rojo){
         this.color = rojo;
     }
